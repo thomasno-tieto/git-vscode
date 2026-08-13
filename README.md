@@ -1,2 +1,3 @@
-# git-vscode
-My test github
+# Git in VS Code
+
+Lets make some code changes
